@@ -1,9 +1,9 @@
 {
 	09/12/2026 CSM UD 18:12
 	
-	"Il lettore legge,
-         il Leone impara,
-         il Saggio comprende. 
+	Il lettore legge,
+        il Leone impara,
+        il Saggio comprende. 
 }
 
 {
@@ -14,3 +14,10 @@
 	la katana illumina.
 }
 
+{
+	12/12/2026 02:51 pm
+         
+        Il judoka assorbe come una spugna,
+        il ronin ha l'anima libera,
+	il viaggiatore viaggia. 
+}
